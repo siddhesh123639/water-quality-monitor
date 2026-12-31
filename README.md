@@ -2,7 +2,7 @@
 
 A real-time water quality monitoring system using IoT sensor simulation and Machine Learning classifiers, deployed on Streamlit Cloud.
 
-## 🔬 Project Overview
+##  Project Overview
 
 Periodic manual water testing fails to capture sudden contamination events. This project integrates simulated IoT sensor data with ML classifiers to create a continuous, real-time monitoring system capable of immediately detecting and alerting authorities to hazardous changes in water quality.
 
