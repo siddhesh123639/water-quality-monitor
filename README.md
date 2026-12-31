@@ -1,4 +1,4 @@
-# 💧 Water Quality Monitoring System
+#  Water Quality Monitoring System
 
 A real-time water quality monitoring system using IoT sensor simulation and Machine Learning classifiers, deployed on Streamlit Cloud.
 
@@ -6,17 +6,17 @@ A real-time water quality monitoring system using IoT sensor simulation and Mach
 
 Periodic manual water testing fails to capture sudden contamination events. This project integrates simulated IoT sensor data with ML classifiers to create a continuous, real-time monitoring system capable of immediately detecting and alerting authorities to hazardous changes in water quality.
 
-## 🚀 Live Demo
+##  Live Demo
 
-👉 **[Open Live App](https://water-quality-monitor-gasf6pdpgdjywecrzmbx5t.streamlit.app/)**
+ **[Open Live App](https://water-quality-monitor-gasf6pdpgdjywecrzmbx5t.streamlit.app/)**
 
-## 📊 Features
+##  Features
 
 - **Manual Test Tab** — Enter water parameters via sliders → instant Safe/Contaminated prediction
 - **Sensor Simulation Tab** — Simulates 30 IoT readings with live progress, line chart, and alert log
 - **Model Sidebar** — Shows classifier used and WHO safety thresholds
 
-## 🤖 ML Models Trained
+##  ML Models Trained
 
 | Model | Accuracy | F1 Score |
 |---|---|---|
@@ -26,19 +26,19 @@ Periodic manual water testing fails to capture sudden contamination events. This
 
 **Best Model: Random Forest Classifier**
 
-## 📁 Dataset
+##  Dataset
 
 [Kaggle — Water Potability Dataset](https://www.kaggle.com/datasets/adityakadiwal/water-potability)
 - 3,276 samples · 9 features · Binary classification (Potable / Not Potable)
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 - Python, scikit-learn, pandas, numpy
 - Streamlit (dashboard)
 - joblib (model serialization)
 - Deployed on: Streamlit Cloud
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 ├── app.py                  # Streamlit dashboard
@@ -50,7 +50,7 @@ Periodic manual water testing fails to capture sudden contamination events. This
     └── models.ipynb        # Model training & comparison
 ```
 
-## 🏃 Run Locally
+##  Run Locally
 
 ```bash
 git clone https://github.com/siddhesh123639/water-quality-monitor
